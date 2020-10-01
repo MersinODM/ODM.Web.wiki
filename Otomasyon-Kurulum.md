@@ -6,3 +6,6 @@ Otomasyon kurulum aşamaları
 İzin alınması gereken klasörler:
 otomasyon/storage klasörü ve tüm alt klasörleri
 otomasyon/bootstrap/cache klasörü
+
+2. Aşama : Google iki adımlı doğrulamayı aktif hale getirip, uygulama şifresi oluşturmalısınız. 
+![](resimag.com/p1/83717db6f0f.jpeg)
