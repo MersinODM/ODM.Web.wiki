@@ -38,13 +38,15 @@ https://github.com/electropsycho/ODM.Web/releases
 ![](https://resimag.com/p1/61d5b6de448.jpeg)
 7. Aşama: institutions tablosu
 ![](https://resimag.com/p1/ee1a017c9a3.jpeg)
-Bu tabloya kurumlarımızı ekleyeceğiz. Bunun için grupta paylaşılan excel dosyası formatına göre kurumlarınızı yazın. (İl mem istatistik biriminden toplu liste alınabilir. )
+Bu tabloya kurumlarımızı ekleyeceğiz. Bunun için grupta paylaşılan excel dosyası formatına göre kurumlarınızı yazın. (İl mem istatistik biriminden toplu liste alınabilir. ) Elinizde tablo olması dahi excelde aşağıdaki alanlara göre tabloyu oluşturabilirsiniz.
 
 ![](https://resimag.com/p1/ba7c4ff5a8d.jpeg)
 
 Excel tablomuzda kurum kodu = id, unit_id=bağlı olunan genel müdürlüğü ifade eder. Unit_id ler için aşağıdaki tabloyu kullanabilirsiniz.
 
 ![](https://resimag.com/p1/02f1400c78e.jpeg)
+
+Excel belgenizdeki verileri csv formatına çevirerek veritabanına yükleyerek kurum ekleme işlemini tamamlıyoruz.
 
 8. Aşama: Sisteme giriş yapma : İlk kurulum kullanıcı adı: admin@odm.meb.gov.tr Şifre: Odm.1234 şeklinde olacaktır lütfen bunları değiştirmeyi unutmayınız.
 
