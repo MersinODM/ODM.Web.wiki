@@ -37,7 +37,7 @@ https://github.com/electropsycho/ODM.Web/releases
 6. Aşama: Settings tablosu
 ![](https://resimag.com/p1/61d5b6de448.jpeg)
 7. Aşama: institutions tablosu
-
+![](https://resimag.com/p1/ee1a017c9a3.jpeg)
 Bu tabloya kurumlarımızı ekleyeceğiz. Bunun için grupta paylaşılan excel dosyası formatına göre kurumlarınızı yazın. (İl mem istatistik biriminden toplu liste alınabilir. )
 
 ![](https://resimag.com/p1/ba7c4ff5a8d.jpeg)
