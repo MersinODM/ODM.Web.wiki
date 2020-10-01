@@ -60,10 +60,10 @@ c- Üst komisyon: Soru değerlendirmelerini yapacak öğretmenler rolü
 ![](https://resimag.com/p1/a87b7084fee.jpeg)
 
 Bu formu doldurup kayıt talebi oluşturulduktan sonra öğretmenin epostasını kayıt talebinin alındığına ve onaya düştüğünü belirten bilgilendirme epostası sistem tarafından gönderilir ve yöneticilerin hesanına kayıt talebi düşer. Kullanıcı yönetimi bölümünden yöneticiler gelen kayıt taleplerini onayladıkları zaman öğretmene şifre oluşturma bağlantısı bulunan yeni bir eposta sistem tarafından gönderilir. Öğretmen epostadaki ilgili bağlantıya tıklayarak kendi şifresini oluşturur.
-• Sistemde kazanımlar yüklü haldedir ve her öğretmene kendi branşına ait kazanımlar listelenir.
-• Sisteme sorular pdf formatında yüklenebilir ve dosya boyutu 1.2 MB den fazla olamaz.
-• Sisteme yüklenen sorulara yönetici tarafından en az 2 tane değerlendirici ataması yapılır.
-• Değerlendirici öğretmenler 1-5 arası puanlama yaparlar.
-• Soru puanı 3,5 ve üzerinde ise soru direk havuza düşer. 3 puan aldıysa revizyon yapılması gereken sorudur, değerlendirici öğretmenler neden revizyon gerekliyse sebeplerini ilgili kutulara yazarlar, soru sahibi değişikliklerini yaparak soruyu yeniden yükleyebilir. Daha düşük puanlı sorular ise kullanılamaz olarak kaydedilir.
-• Soru sahibi yazdığı soruda hata farkederse soru silme talebi gönderebilir. Bu talep yönetici ekranında soru yönetimi-soru silme istekleri bölümünden takip edilebilir.
+*  Sistemde kazanımlar yüklü haldedir ve her öğretmene kendi branşına ait kazanımlar listelenir.
+* Sisteme sorular pdf formatında yüklenebilir ve dosya boyutu 1.2 MB den fazla olamaz.
+*  Sisteme yüklenen sorulara yönetici tarafından en az 2 tane değerlendirici ataması yapılır.
+*  Değerlendirici öğretmenler 1-5 arası puanlama yaparlar.
+*  Soru puanı 3,5 ve üzerinde ise soru direk havuza düşer. 3 puan aldıysa revizyon yapılması gereken sorudur, değerlendirici öğretmenler neden revizyon gerekliyse sebeplerini ilgili kutulara yazarlar, soru sahibi değişikliklerini yaparak soruyu yeniden yükleyebilir. Daha düşük puanlı sorular ise kullanılamaz olarak kaydedilir.
+*  Soru sahibi yazdığı soruda hata farkederse soru silme talebi gönderebilir. Bu talep yönetici ekranında soru yönetimi-soru silme istekleri bölümünden takip edilebilir.
 Soruları değerlendirici öğretmene atadıktan sonra bu işlemin geri dönüşü otomasyon üzerinden yoktur ancak veritabanından ilgili kayıtları silerek değiştirerek düzeltebilirsiniz. Bu yüzden yaşadığımız tecrübelere göre tavsiyem değerlendirici öğretmen ataması yaparken aktif olarak çalışan öğretmenlerinize bu yetkiyi verin ve mümkünse soru atamadan önce kendilerini bilgilendirin.
